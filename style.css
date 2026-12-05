@@ -94,9 +94,9 @@ button {
 }
 
 .workout-filter.active {
-    border-color: #166534;
+    border-color: #80bf7f;
     color: #ffffff;
-    background-color: #166534;
+    background-color: #80bf7f;
 }
 
 .workout-filter:focus-visible {
