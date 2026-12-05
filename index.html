@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Set, Get Fit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Get Set, Get Fit</h1>
+        <p>Your Personal Workout Tracker</p>
+    </header>
+    <main>
+        <!-- Workout Summary -->
+        <section class="summary">
+            <h2>Workout Summary</h2>
+            <div class="stats">
+                <p>Total Workouts: <span id="totalWorkouts">0</span></p>
+                <p>Completed: <span id="completedWorkouts">0</span></p>
+            </div>
+            <h3>Progress Bar</h3>
+            <div class="progress-container" role="progressbar" aria-label="Completed workouts" aria-valuemin="0"
+                aria-valuemax="100" aria-valuenow="0">
+                <div id="progressBar"></div>
+            </div>
+            <p id="progressText">0% Complete</p>
+        </section>
+
+        <!-- Add Workout -->
+        <section class="add-workout">
+            <h2>Add Workout</h2>
+            <form id="workoutForm">
+                <label for="exerciseName">Exercise Name:</label>
+                <input type="text" id="exerciseName" placeholder="Enter exercise name" required>
+                <label for="repsGoal">Reps goal:</label>
+                <input type="number" id="repsGoal" min="1" step="1" required>
+                <label for="category">Category:</label>
+                <select id="category" required>
+                    <option value="">Choose a category</option>
+                    <option value="Cardio">Cardio</option>
+                    <option value="Upper Body">Upper Body</option>
+                    <option value="Lower Body">Lower Body</option>
+                    <option value="Core">Core</option>
+                    <option value="Flexibility">Flexibility</option>
+                </select>
+                <button type="submit">Add Workout</button>
+
+            </form>
+        </section>
+        <!-- My Workouts -->
+        <section class="my-workouts">
+            <h2>My Workouts</h2>
+            <div class="workout-filters" role="group" aria-label="Filter workouts by status">
+                <button class="workout-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="workout-filter" type="button" data-filter="completed" aria-pressed="false">Completed</button>
+                <button class="workout-filter" type="button" data-filter="half-completed" aria-pressed="false">Half completed</button>
+                <button class="workout-filter" type="button" data-filter="not-completed" aria-pressed="false">Not completed</button>
+            </div>
+            <ul id="workoutList">
+                <!-- Workouts will appear here -->
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>Get Set, Get Fit! Never Give Up!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
