@@ -57,6 +57,15 @@ section {
     font-weight: 600;
 }
 
+#storageMessage {
+    margin: 0;
+    padding: 10px 12px;
+    border: 1px solid #b91c1c;
+    border-radius: 8px;
+    color: #7f1d1d;
+    background-color: #fef2f2;
+}
+
 #workoutForm {
     display: grid;
     gap: 10px;
